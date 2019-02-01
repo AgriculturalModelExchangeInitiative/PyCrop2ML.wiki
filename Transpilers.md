@@ -14,3 +14,4 @@ A list of ideas to go from Python / Cython to different languages.
 
 # Meta-language and parsers
 * textx : http://textx.github.io/
+* lark: https://github.com/lark-parser/lark
