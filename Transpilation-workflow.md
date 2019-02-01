@@ -1,1 +1,1 @@
-<img width="487" alt="transformation_workflow" src="https://user-images.githubusercontent.com/34443570/52114650-df571500-260c-11e9-906c-0cca66ee445e.PNG">
+<img width="600" alt="transformation_workflow" src="https://user-images.githubusercontent.com/34443570/52114650-df571500-260c-11e9-906c-0cca66ee445e.PNG">
